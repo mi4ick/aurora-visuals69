@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "aurora_visuals",
+  "version": "1.3.0",
+  "name": "Aurora Visuals",
+  "description": "Client-side visuals: HUD, particles, crosshair, time changer.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.aurora.AuroraClient"] },
+  "mixins": ["aurora_visuals.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
